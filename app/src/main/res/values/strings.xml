@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">Fridge Smart</string>
+    <string name="app_title_header">FRIDGE SMART</string>
+    <string name="app_subtitle_header">Tủ lạnh số · Quản lý thực phẩm, hạn chế lãng phí</string>
+
+    <!-- Stats -->
+    <string name="stat_total_label">Thực phẩm đang lưu</string>
+    <string name="stat_priority_label">Cần ưu tiên dùng</string>
+    <string name="stat_expired_label">Đã quá ngày ghi nhận</string>
+
+    <!-- Tabs -->
+    <string name="tab_inventory">Thực phẩm</string>
+    <string name="tab_add">Thêm mới</string>
+    <string name="tab_recipes">Gợi ý món</string>
+    <string name="tab_stats">Thống kê</string>
+
+    <!-- Inventory -->
+    <string name="inventory_title">Danh sách thực phẩm</string>
+    <string name="search_placeholder">Tìm tên thực phẩm…</string>
+    <string name="search_clear_cd">Xóa từ khóa tìm kiếm</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_priority">Cần ưu tiên</string>
+    <string name="filter_expired">Đã quá hạn</string>
+    <string name="filter_ok">Trong mốc</string>
+    <string name="quantity_unset">Chưa ghi số lượng</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_mark_used">Đã sử dụng</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_restore">Khôi phục</string>
+    <string name="empty_title">Tủ lạnh chưa có thực phẩm nào</string>
+    <string name="empty_subtitle">Hãy chọn “Thêm mới” để bắt đầu theo dõi hạn dùng và giảm lãng phí thực phẩm.</string>
+    <string name="empty_filtered_title">Không tìm thấy thực phẩm phù hợp</string>
+    <string name="empty_filtered_subtitle">Thử đổi từ khóa tìm kiếm hoặc chọn bộ lọc khác.</string>
+    <string name="empty_cta">Thêm thực phẩm đầu tiên</string>
+    <string name="inventory_notice">Trạng thái được tính theo ngày bạn nhập, không thể xác định thực phẩm còn an toàn hay không. Hãy kiểm tra cách bảo quản, bao bì, mùi, màu sắc và hướng dẫn của nhà sản xuất; không dùng thực phẩm nghi ngờ hư hỏng.</string>
+
+    <!-- Status Pills -->
+    <string name="status_ok">Trong mốc đã ghi</string>
+    <string name="status_soon">Cần ưu tiên kiểm tra/dùng</string>
+    <string name="status_late">Đã qua ngày ghi nhận</string>
+
+    <!-- Add / Edit Form -->
+    <string name="form_title_add">Thêm thực phẩm mới</string>
+    <string name="form_title_edit">Chỉnh sửa thực phẩm</string>
+    <string name="field_name_label">Tên thực phẩm *</string>
+    <string name="field_name_placeholder">Ví dụ: Sữa tươi</string>
+    <string name="field_name_error">Vui lòng nhập tên thực phẩm.</string>
+    <string name="field_quantity_label">Số lượng</string>
+    <string name="field_quantity_placeholder">Ví dụ: 2 hộp</string>
+    <string name="field_category_label">Nhóm thực phẩm</string>
+    <string name="field_added_label">Ngày thêm vào tủ *</string>
+    <string name="field_expiry_label">Ngày hết hạn / cần dùng trước *</string>
+    <string name="field_note_label">Ghi chú (tùy chọn)</string>
+    <string name="field_note_placeholder">Ví dụ: Để ngăn mát</string>
+    <string name="btn_save_food">Lưu thực phẩm</string>
+    <string name="btn_update_food">Cập nhật thực phẩm</string>
+    <string name="btn_reset_form">Xóa nội dung</string>
+    <string name="btn_cancel_edit">Hủy sửa</string>
+    <string name="quick_expiry_label">Gợi ý nhanh mốc sử dụng:</string>
+    <string name="add_notice">Nên ghi ngày theo nhãn sản phẩm hoặc hướng dẫn bảo quản phù hợp. Với thực phẩm tươi sống không có hạn in sẵn, hãy ghi mốc cần kiểm tra/sử dụng theo hướng dẫn đáng tin cậy.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_confirm_expiry_title">Xác nhận ngày hết hạn</string>
+    <string name="dialog_confirm_expiry_body">Mốc hết hạn sớm hơn ngày thêm. Bạn vẫn muốn lưu?</string>
+    <string name="dialog_confirm_save">Vẫn lưu</string>
+    <string name="dialog_confirm_used_title">Đánh dấu đã sử dụng</string>
+    <string name="dialog_confirm_delete_title">Xóa thực phẩm</string>
+    <string name="dialog_confirm_import_title">Nhập dữ liệu sao lưu</string>
+    <string name="dialog_confirm_import_body">Nhập dữ liệu sẽ thay thế danh sách hiện tại. Tiếp tục?</string>
+    <string name="dialog_cancel">Hủy</string>
+    <string name="dialog_confirm">Xác nhận</string>
+    <string name="dialog_pick_date_ok">Chọn</string>
+
+    <!-- Recipes -->
+    <string name="recipes_title">Gợi ý món ăn từ nguyên liệu đang có</string>
+    <string name="recipes_subtitle">Chọn những nguyên liệu bạn đang có. Đây là gợi ý tham khảo, hãy kiểm tra độ tươi và an toàn của nguyên liệu trước khi nấu.</string>
+    <string name="recipes_input_label">Nguyên liệu (cách nhau bằng dấu phẩy)</string>
+    <string name="recipes_input_placeholder">Ví dụ: trứng, cà chua, rau cải</string>
+    <string name="recipes_btn_suggest">Gợi ý món ăn</string>
+    <string name="recipes_pantry_label">Chọn nhanh từ tủ lạnh đang lưu:</string>
+    <string name="recipes_use_all">Lấy tất cả từ tủ</string>
+    <string name="recipes_exact_heading">Món nấu được ngay</string>
+    <string name="recipes_partial_heading">Gợi ý gần đúng (cần thêm nguyên liệu)</string>
+    <string name="recipes_item_disclaimer">Gợi ý dựa trên nguyên liệu đã nhập. Kiểm tra nguyên liệu và cách chế biến phù hợp.</string>
+    <string name="recipes_empty">Chưa tìm thấy gợi ý phù hợp. Hãy thử nhập thêm hoặc đổi tên nguyên liệu.</string>
+
+    <!-- Stats & Backup -->
+    <string name="stats_title">Thống kê quản lý</string>
+    <string name="stats_status_chart_title">Tỷ lệ trạng thái thực phẩm</string>
+    <string name="stats_category_chart_title">Phân bổ theo nhóm thực phẩm</string>
+    <string name="stats_used_section_title">Đã đánh dấu sử dụng</string>
+    <string name="stats_used_empty">Chưa có thực phẩm nào được đánh dấu đã sử dụng.</string>
+    <string name="stats_backup_title">Sao lưu &amp; khôi phục dữ liệu</string>
+    <string name="btn_export">Xuất dữ liệu</string>
+    <string name="btn_import">Nhập dữ liệu</string>
+    <string name="stats_notice">Dữ liệu được lưu cục bộ trên thiết bị này. Nếu gỡ ứng dụng hoặc đổi thiết bị, dữ liệu có thể mất. Hãy xuất bản sao lưu định kỳ.</string>
+    <string name="footer_caption">FRIDGE SMART · Tủ lạnh số</string>
+
+    <!-- Messages -->
+    <string name="msg_food_saved">Đã lưu thực phẩm vào tủ.</string>
+    <string name="msg_food_updated">Đã cập nhật thông tin thực phẩm.</string>
+    <string name="msg_food_used">Đã đánh dấu đã sử dụng.</string>
+    <string name="msg_food_restored">Đã khôi phục về danh sách đang lưu.</string>
+    <string name="msg_food_deleted">Đã xóa thực phẩm.</string>
+    <string name="msg_export_success">Đã xuất bản sao lưu thành công.</string>
+    <string name="msg_export_error">Không thể xuất dữ liệu. Vui lòng thử lại.</string>
+    <string name="msg_import_success">Đã nhập dữ liệu.</string>
+    <string name="msg_import_invalid">Tệp không hợp lệ.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">Hình minh họa Fridge Smart</string>
+    <string name="cd_empty_fridge">Hình minh họa tủ lạnh trống</string>
+    <string name="cd_recipe_banner">Hình minh họa nguyên liệu nấu ăn tươi sống</string>
+    <string name="cd_pick_date">Chọn ngày</string>
+</resources>

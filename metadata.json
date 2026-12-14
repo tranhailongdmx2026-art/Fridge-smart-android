@@ -1,0 +1,6 @@
+{
+  "name": "Fridge Smart",
+  "description": "Tủ lạnh số — Quản lý thực phẩm, theo dõi mốc sử dụng, gợi ý món ăn và sao lưu dữ liệu ngay trên thiết bị.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
